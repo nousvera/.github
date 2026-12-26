@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="nvr.png" width="100%" alt="Nousvera Research">
+  <img src="../assets/nvr.png" width="100%" alt="Nousvera Research">
 </p>
 
 ## Understanding Intelligence and Life
