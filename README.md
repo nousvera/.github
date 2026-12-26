@@ -25,4 +25,3 @@ Our inquiry begins with three fundamental questions:
 Scientific curiosity, intellectual independence, rigorous inquiry,
 reproducibility, and openness guide our pursuit of fundamental understanding.
 
-[Hugging Face](https://huggingface.co/nousvera)
